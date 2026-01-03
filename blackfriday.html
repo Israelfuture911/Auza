@@ -1,0 +1,250 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+  <meta charset="UTF-8" />
+  <meta name="viewport" content="width=device-width, initial-scale=1" />
+  <title>Auza Black Friday</title>
+  <style>
+    :root {
+      --jumia-orange: #f68b1e;
+      --jumia-black: #222;
+      --jumia-white: #fff;
+      --jumia-gray: #f5f5f5;
+    }
+
+    body {
+      font-family: Arial, sans-serif;
+      background: var(--jumia-gray);
+      margin: 0;
+      color: var(--jumia-black);
+    }
+
+    header {
+      background: var(--jumia-orange);
+      color: var(--jumia-white);
+      padding: 15px;
+      font-weight: bold;
+      text-align: center;
+    }
+
+    .hero {
+      background: var(--jumia-white);
+      text-align: center;
+      padding: 40px 20px;
+    }
+
+    .hero h1 {
+      color: var(--jumia-orange);
+      font-size: 2.5rem;
+      margin-bottom: 10px;
+    }
+
+    .hero p {
+      font-size: 1.1rem;
+      color: #555;
+    }
+
+    .countdown {
+      display: flex;
+      justify-content: center;
+      gap: 15px;
+      margin-top: 20px;
+    }
+
+    .time {
+      background: var(--jumia-orange);
+      color: var(--jumia-white);
+      padding: 10px 15px;
+      border-radius: 6px;
+      text-align: center;
+      min-width: 70px;
+    }
+
+    .time .num {
+      font-size: 1.5rem;
+      font-weight: bold;
+    }
+
+    .coupon {
+      margin-top: 20px;
+    }
+
+    .code {
+      background: #fff3e0;
+      border: 2px dashed var(--jumia-orange);
+      color: var(--jumia-orange);
+      padding: 10px 15px;
+      font-weight: bold;
+      display: inline-block;
+      border-radius: 6px;
+    }
+
+    .copy {
+      background: var(--jumia-orange);
+      color: var(--jumia-white);
+      border: none;
+      padding: 10px 15px;
+      margin-left: 10px;
+      cursor: pointer;
+      border-radius: 6px;
+    }
+
+    .grid {
+      display: grid;
+      grid-template-columns: repeat(auto-fit, minmax(220px, 1fr));
+      gap: 20px;
+      padding: 20px;
+    }
+
+    .card {
+      background: var(--jumia-white);
+      border: 1px solid #ddd;
+      border-radius: 6px;
+      overflow: hidden;
+      text-align: center;
+      position: relative;
+    }
+
+    .card img {
+      width: 100%;
+      height: 200px;
+      object-fit: cover;
+    }
+
+    .discount {
+      background: var(--jumia-orange);
+      color: var(--jumia-white);
+      padding: 5px 10px;
+      font-weight: bold;
+      position: absolute;
+      top: 10px;
+      left: 10px;
+      border-radius: 4px;
+    }
+
+    .price {
+      margin: 10px 0;
+    }
+
+    .old { text-decoration: line-through; color: #888; }
+    .new { color: var(--jumia-orange); font-weight: bold; }
+
+    .btn {
+      background: var(--jumia-orange);
+      color: var(--jumia-white);
+      border: none;
+      padding: 10px 15px;
+      cursor: pointer;
+      margin-bottom: 15px;
+      border-radius: 4px;
+    }
+
+    footer {
+      background: var(--jumia-black);
+      color: var(--jumia-white);
+      text-align: center;
+      padding: 20px;
+      margin-top: 20px;
+    }
+  </style>
+</head>
+<body>
+  <header>
+    AUZA Black Friday • Up to 70% Off
+  </header>
+
+  <section class="hero">
+    <h1>Black Friday Mega Sale</h1>
+    <p>Shop exclusive deals on fashion, electronics, and more. Limited time only!</p>
+
+    <div class="countdown">
+      <div class="time"><div class="num" id="days">07</div><div>Days</div></div>
+      <div class="time"><div class="num" id="hours">20</div><div>Hours</div></div>
+      <div class="time"><div class="num" id="mins">30</div><div>Minutes</div></div>
+      <div class="time"><div class="num" id="secs">50</div><div>Seconds</div></div>
+    </div>
+
+    <div class="coupon">
+      <span class="code" id="coupon">AUZA-BF25</span>
+      <button class="copy" id="copyBtn">Copy Code</button>
+      <span id="copyState" style="display:none;">Copied!</span>
+    </div>
+  </section>
+
+  <section class="grid">
+    <div class="card">
+      <div class="discount">-40%</div>
+      <img src="https://via.placeholder.com/220x200" alt="Product">
+      <h3>Smartphone XYZ</h3>
+      <div class="price"><span class="old">$300</span> <span class="new">$180</span></div>
+      <button class="btn">Add to Cart</button>
+    </div>
+
+    <div class="card">
+      <div class="discount">-55%</div>
+      <img src="https://via.placeholder.com/220x200" alt="Product">
+      <h3>Designer Dress</h3>
+      <div class="price"><span class="old">$220</span> <span class="new">$99</span></div>
+      <button class="btn">Add to Cart</button>
+    </div>
+
+    <div class="card">
+      <div class="discount">-35%</div>
+      <img src="https://via.placeholder.com/220x200" alt="Product">
+      <h3>Minimal Sneakers</h3>
+      <div class="price"><span class="old">$120</span> <span class="new">$78</span></div>
+      <button class="btn">Add to Cart</button>
+    </div>
+
+    <div class="card">
+      <div class="discount">-50%</div>
+      <img src="https://via.placeholder.com/220x200" alt="Product">
+      <h3>Crossbody Bag</h3>
+      <div class="price"><span class="old">$180</span> <span class="new">$90</span></div>
+      <button class="btn">Add to Cart</button>
+    </div>
+  </section>
+
+  <footer>
+    © 2025 Auza. Black Friday terms apply. Limited stock available.
+  </footer>
+
+  <script>
+    // Countdown timer
+    const endDate = new Date("Nov 30, 2025 23:59:59").getTime();
+    const daysEl = document.getElementById("days");
+    const hoursEl = document.getElementById("hours");
+    const minsEl = document.getElementById("mins");
+    const secsEl = document.getElementById("secs");
+
+    function updateCountdown(){
+      const now = new Date().getTime();
+      const diff = Math.max(endDate - now, 0);
+      const days = Math.floor(diff / (1000*60*60*24));
+      const hours = Math.floor((diff % (1000*60*60*24)) / (1000*60*60));
+      const mins = Math.floor((diff % (1000*60*60)) / (1000*60));
+      const secs = Math.floor((diff % (1000*60)) / 1000);
+      daysEl.textContent = String(days).padStart(2,'0');
+      hoursEl.textContent = String(hours).padStart(2,'0');
+      minsEl.textContent = String(mins).padStart(2,'0');
+      secsEl.textContent = String(secs).padStart(2,'0');
+    }
+    setInterval(updateCountdown, 1000);
+    updateCountdown();
+
+    // Copy coupon
+    const copyBtn = document.getElementById("copyBtn");
+    const coupon = document.getElementById("coupon");
+    const copyState = document.getElementById("copyState");
+    copyBtn.addEventListener("click", async () => {
+      try {
+        await navigator.clipboard.writeText(coupon.textContent.trim());
+        copyState.style.display = "inline";
+        setTimeout(()=> copyState.style.display = "none", 1800);
+      } catch (e) {
+        alert("Copy failed. Please copy manually.");
+      }
+    });
+  </script>
+</body>
+</html>

@@ -1,0 +1,169 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+  <meta charset="UTF-8">
+  <title>Forgot Password - Jumia Style</title>
+  <style>
+    body {
+      font-family: Arial, sans-serif;
+      background-image: url(images/LCPT.gif);
+      background-size: cover;
+      background-position: center;
+      display: flex;
+      justify-content: center;
+      align-items: center;
+      height: 100vh;
+      margin: 0;
+      overflow: hidden;
+    }
+    canvas {
+      position: fixed;
+      top: 0;
+      left: 0;
+      width: 100%;
+      height: 100%;
+      z-index: -1; /* behind everything */
+    }
+    .container {
+      width: 350px;
+      padding: 30px;
+      border: 1px solid #ddd;
+      border-radius: 6px;
+      text-align: center;
+      background: rgba(255,255,255,0.9); /* slight transparency */
+    }
+    .logo {
+      margin-bottom: 20px;
+    }
+    h2 {
+      margin-bottom: 10px;
+      font-size: 20px;
+      color: #333;
+    }
+    p {
+      font-size: 14px;
+      color: #666;
+      margin-bottom: 20px;
+    }
+    input[type="email"] {
+      width: 100%;
+      padding: 10px;
+      margin-bottom: 15px;
+      border: 1px solid #ccc;
+      border-radius: 4px;
+    }
+    button {
+      width: 100%;
+      padding: 12px;
+      background: #f68b1e; /* Jumia orange */
+      border: none;
+      border-radius: 4px;
+      color: #fff;
+      font-size: 16px;
+      cursor: pointer;
+    }
+    button:hover {
+      background: #d97706;
+    }
+    .links {
+      margin-top: 15px;
+      font-size: 13px;
+    }
+    .links a {
+      color: #f68b1e;
+      text-decoration: none;
+    }
+  </style>
+</head>
+<body>
+  <!-- Bubble canvas -->
+  <canvas id="bubble"></canvas>
+
+  <div class="container">
+    <div class="logo">
+      <img src="images/logo_Auza.jpg" alt="Logo" width="120">
+    </div>
+    <h2>Forgot Your Password?</h2>
+    <p>Enter your email address and we’ll send you a link to reset your password.</p>
+    <form id="resetForm">
+      <input type="email" id="email" placeholder="Email Address" required>
+      <button type="submit">Reset Password</button>
+    </form>
+    <div class="links">
+      <a href="login.html">Back to Login</a> | <a href="signup.html">Create Account</a>
+    </div>
+  </div>
+
+  <script>
+    // Reset form alert
+    document.getElementById("resetForm").addEventListener("submit", function(e) {
+      e.preventDefault();
+      const email = document.getElementById("email").value;
+      alert("If this email is registered, a reset link will be sent to: " + email);
+    });
+
+    // Bubble animation
+    const canvas = document.getElementById("bubbles");
+    const ctx = canvas.getContext("2d");
+    canvas.width = window.innerWidth;
+    canvas.height = window.innerHeight;
+
+    const bubblesArray = [];
+    const numBubbles = 70;
+
+    class Bubble {
+      constructor() {
+        this.x = Math.random() * canvas.width;
+        this.y = canvas.height + Math.random() * 100; // start below screen
+        this.size = Math.random() * 12 + 6;
+        this.growth = Math.random() * 0.02 + 0.01; // expansion rate
+        this.speedY = Math.random() * 1 + 0.5;
+        this.speedX = Math.random() * 0.5 - 0.25; // slight sideways drift
+        this.opacity = Math.random() * 0.4 + 0.3;
+      }
+      update() {
+        this.y -= this.speedY;
+        this.x += this.speedX;
+        this.size += this.growth; // expand as they rise
+        if (this.y + this.size < 0) {
+          this.y = canvas.height + Math.random() * 100;
+          this.x = Math.random() * canvas.width;
+          this.size = Math.random() * 12 + 6; // reset size
+        }
+      }
+      draw() {
+        ctx.beginPath();
+        ctx.arc(this.x, this.y, this.size, 0, Math.PI * 2);
+        ctx.fillStyle = `rgba(0, 150, 255, ${this.opacity})`; // water blue
+        ctx.fill();
+        ctx.strokeStyle = "rgba(255,255,255,0.6)";
+        ctx.lineWidth = 1;
+        ctx.stroke();
+      }
+    }
+
+    function init() {
+      for (let i = 0; i < numBubbles; i++) {
+        bubblesArray.push(new Bubble());
+      }
+    }
+
+    function animate() {
+      ctx.clearRect(0, 0, canvas.width, canvas.height);
+      bubblesArray.forEach(b => {
+        b.update();
+        b.draw();
+      });
+      requestAnimationFrame(animate);
+    }
+
+    init();
+    animate();
+
+    window.addEventListener("resize", () => {
+      canvas.width = window.innerWidth;
+      canvas.height = window.innerHeight;
+    });
+  </script>
+</body>
+</html>

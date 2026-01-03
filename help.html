@@ -1,0 +1,120 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+  <meta charset="UTF-8">
+  <title>Help Dropdown Menu</title>
+  <style>
+    body {
+      font-family: Arial, sans-serif;
+    }
+
+    .help-menu {
+      position: relative;
+      display: inline-block;
+    }
+
+    .help-button {
+      background-color: #333;
+      color: white;
+      padding: 10px 20px;
+      border: none;
+      cursor: pointer;
+      font-size: 16px;
+    }
+
+    .dropdown-content {
+      display: none;
+      position: absolute;
+      background-color: #fff;
+      min-width: 220px;
+      box-shadow: 0 8px 16px rgba(0,0,0,0.2);
+      z-index: 1;
+      border-radius: 4px;
+      overflow: hidden;
+    }
+
+    .dropdown-content a {
+      padding: 12px 16px;
+      display: block;
+      text-decoration: none;
+      color: #333;
+      border-bottom: 1px solid #eee;
+    }
+
+    .dropdown-content a:hover {
+      background-color: #f1f1f1;
+    }
+
+    .contact-buttons {
+      display: flex;
+      justify-content: space-around;
+      padding: 10px;
+      background-color: #f9f9f9;
+    }
+
+    .chat-button {
+      background-color: orange;
+      color: white;
+      border: none;
+      padding: 8px 12px;
+      cursor: pointer;
+      border-radius: 4px;
+    }
+
+    .whatsapp-button {
+      background-color: green;
+    
+      border: none;
+      padding: 8px 12px;
+      cursor: pointer;
+      border-radius: 4px;
+    }
+  </style>
+</head>
+<body>
+
+<div class="help-menu">
+  <button class="help-button" onclick="toggleDropdown()">Help</button>
+  <div class="dropdown-content" id="helpDropdown">
+    <a href="#">Help Center</a>
+    <a href="#">Place an Order</a>
+    <a href="#">Pay for Your Order</a>
+    <a href="#">Track Your Order</a>
+    <a href="#">Cancel an Order</a>
+    <a href="#">Create a Return</a>
+    <div class="contact-buttons">
+      <button class="chat-button" onclick="startLiveChat()">Live Chat</button>
+      <button class="whatsapp-button" onclick="openWhatsApp()">WhatsApp</button>
+    </div>
+  </div>
+</div>
+
+<script>
+  function toggleDropdown() {
+    const dropdown = document.getElementById("helpDropdown");
+    dropdown.style.display = dropdown.style.display === "block" ? "none" : "block";
+  }
+
+  function startLiveChat() {
+    alert("Starting live chat...");
+    // Replace with actual live chat URL or function
+  }
+
+  function openWhatsApp() {
+    window.open("https://wa.me/055665687", "_blank");
+    // Replace with your WhatsApp business number
+  }
+
+  // Optional: Close dropdown if clicked outside
+  window.onclick = function(event) {
+    if (!event.target.matches('.help-button')) {
+      const dropdown = document.getElementById("helpDropdown");
+      if (dropdown.style.display === "block") {
+        dropdown.style.display = "none";
+      }
+    }
+  }
+</script>
+
+</body>
+</html>

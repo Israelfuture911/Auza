@@ -1,0 +1,227 @@
+<!doctype html>
+<html lang="en">
+<head>
+  <meta charset="utf-8" />
+  <meta name="viewport" content="width=device-width, initial-scale=1" />
+  <title>AUZA — Tech & Gadgets</title>
+  <link rel="stylesheet" href="test.css">
+  <link rel="stylesheet" href="phone.css">
+</head>
+<body>
+  <!-- TOP BAR -->
+  <div class="topbar">
+    <div class="top-left">
+      <button id="hamburger" aria-label="Open categories" class="hamburger" title="Categories">
+        <span></span><span></span><span></span>
+      </button>
+
+      <!-- AUZA Logo (place auza-logo.png in same folder) -->
+      <div class="brand">
+        <a href="test.html"><img src="images/logo_Auza.jpg" alt="AUZA red and black logo featuring a stylized letter A symbol" class="logo-img"></a>
+        <div class="brand-text">AUZA</div>
+      </div>
+    </div>
+
+    <div class="search-area">
+      <input id="searchInput" type="search" placeholder="Search phones, laptops, accessories...">
+      <button id="searchBtn" class="btn primary">Search</button>
+    </div>
+
+    <div class="top-right">
+      <div class="call">Call to Order: <strong>030 274 0642</strong></div>
+      <div class="top-links">
+        <div class="top-link dropdown" tabindex="0">
+          Account ▾
+          <div class="dropdown-menu" aria-hidden="true">
+            <a href="login.html">Login</a>
+            <a href="register.html">Sign Up</a>
+            <a href="#">Orders</a>
+          </div>
+        </div>
+        <div class="top-link">Help</div>
+        <div class="top-link cart" id="cartBtn">Cart <span class="cart-count">0</span></div>
+      </div>
+    </div>
+  </div>
+
+  
+
+  <!-- SIDEBAR CATEGORIES -->
+  <aside class="sidebar" id="sidebar" aria-hidden="true" aria-label="Categories">
+    <button class="close-sidebar" id="closeSidebar" aria-label="Close categories">&times;</button>
+    <h4>Categories</h4>
+    <ul class="menu-list">
+        <li><a href="phones.html">Phones</a></li>
+        <li><a href="category.html?cat=Laptops">Laptops</a></li>
+        <li><a href="category.html?cat=Gaming">Gaming</a></li>
+        <li><a href="category.html?cat=Audio">Audio</a></li>
+        <li><a href="category.html?cat=Wearables">Wearables</a></li>
+        <li><a href="category.html?cat=Accessories">Accessories</a></li>
+        <li><a href="category.html?cat=Smart Home">Smart Home</a></li>
+        <li><a href="category.html?cat=Drones">Drones</a></li>
+        <li><a href="category.html?cat=Tablets">Tablets</a></li>
+        <li><a href="category.html?cat=TVs & Monitors">TVs & Monitors</a></li>
+        <li><a href="category.html?cat=Power Devices">Power Devices</a></li>
+</ul>
+  </aside>
+
+  <!-- MAIN CONTENT -->
+  <main class="container">
+    <!-- HERO / SLIDER -->
+    <section class="hero">
+      <div class="hero-main">
+        <div class="slider" id="slider">
+          <div class="slide active">
+            <img src="sam_img/sam_banner.png" alt="AUZA Promo 1">
+          </div>
+          <div class="slide">
+            <img src="sam_img/GH_WK44_BF_Singlebanner_Oraimo_SIS_m.png" alt="AUZA Promo 2">
+          </div>
+          <div class="slide">
+            <img src="data:image/svg+xml;utf8,<svg xmlns='http://www.w3.org/2000/svg' width='1200' height='360'><rect width='100%' height='100%' fill='%23ffffff'/><text x='50%' y='50%' font-size='28' fill='%230b0b0b' text-anchor='middle'>Smart Home: Save More on Kits & Bundles</text></svg>" alt="AUZA Promo 3">
+          </div>
+        </div>
+
+        <div class="slider-controls">
+          <button id="prevSlide" aria-label="Previous" class="ctrl">&larr;</button>
+          <div id="dots" class="dots" role="tablist" aria-label="Slide dots"></div>
+          <button id="nextSlide" aria-label="Next" class="ctrl">&rarr;</button>
+        </div>
+      </div>
+
+      <aside class="hero-side">
+        <div class="info-box">
+          <div class="info-item"><strong>AUZA DELIVERY</strong><br/><small>Fast & secure</small></div>
+          <div class="info-item"><strong>SELL ON AUZA</strong><br/><small>Grow your store</small></div>
+          <div class="info-item"><strong>TRACK ORDER</strong><br/><small>Real-time updates</small></div>
+        </div>
+        <div class="treasure">TREASURE HUNT</div>
+      </aside>
+    </section>
+
+<!-- CATEGORY GRID -->
+<section class="category-section">
+    <h2>Top Categories</h2>
+
+    <div class="category-grid">
+
+        <a href="phones-under-1000.html" class="cat-box">
+            Phones Under GHS 1000
+            <span class="arrow">›</span>
+        </a>
+
+        <a href="smartphones.html" class="cat-box">
+            Smartphones
+            <span class="arrow">›</span>
+        </a>
+
+        <a href="tablets.html" class="cat-box">
+            Tablets
+            <span class="arrow">›</span>
+        </a>
+
+        <a href="power-banks.html" class="cat-box">
+            Power Banks
+            <span class="arrow">›</span>
+        </a>
+
+        <a href="smartwatches.html" class="cat-box">
+            Smartwatches
+            <span class="arrow">›</span>
+        </a>
+
+        <a href="headphones.html" class="cat-box">
+            Headphones
+            <span class="arrow">›</span>
+        </a>
+
+        <a href="chargers.html" class="cat-box">
+            Chargers
+            <span class="arrow">›</span>
+        </a>
+
+        <a href="cables.html" class="cat-box">
+            Cables
+            <span class="arrow">›</span>
+        </a>
+
+    </div>
+</section>
+
+
+
+
+            <h2>🔥 Flash Sales</h2>
+            <p class="timer">Ends in <span id="countdown">00:00:00</span></p>
+        </div>
+
+        <div class="product-grid">
+            <!-- 12+ PRODUCT CARDS -->
+            <script>
+                for (let i = 1; i <= 18; i++) {
+                    document.write(`
+                        <div class="product-card">
+                            <img src="phone${(i%5)+1}.jpg">
+                            <h3>AUZA Phone Model ${i}</h3>
+                            <p class="price">GHS ${(500 + i * 20)}</p>
+                            <p class="old-price">GHS ${(650 + i * 20)}</p>
+                            <button>Add to Cart</button>
+                        </div>
+                    `);
+                }
+            </script>
+        </div>
+    </section>
+
+
+    <!-- NEW STOCK SECTION -->
+    <section class="big-grid-section">
+        <h2>New Stock Alert 🚨</h2>
+
+        <div class="big-grid">
+            <!-- 24+ PRODUCT CARDS -->
+            <script>
+                for (let i = 1; i <= 24; i++) {
+                    document.write(`
+                        <div class="product-card">
+                            <img src="tablet${(i%4)+1}.jpg">
+                            <h3>AUZA Tablet ${i}</h3>
+                            <p class="price">GHS ${(900 + i * 25)}</p>
+                            <p class="old-price">GHS ${(1100 + i * 25)}</p>
+                            <button>Add to Cart</button>
+                        </div>
+                    `);
+                }
+            </script>
+        </div>
+    </section>
+
+
+    <!-- ACCESSORIES GRID -->
+    <section class="big-grid-section">
+        <h2>Accessories</h2>
+
+        <div class="big-grid">
+            <script>
+                for (let i = 1; i <= 28; i++) {
+                    document.write(`
+                        <div class="product-card">
+                            <img src="accessory${(i%6)+1}.jpg">
+                            <h3>Accessory ${i}</h3>
+                            <p class="price">GHS ${(40 + i * 5)}</p>
+                            <p class="old-price">GHS ${(80 + i * 5)}</p>
+                            <button>Add to Cart</button>
+                        </div>
+                    `);
+                }
+            </script>
+        </div>
+    </section>
+
+
+    
+  <!-- scroll to top -->
+  <button id="toTop" title="Go to top" aria-label="Scroll to top">▲</button>
+<script src="test.js"></script>
+</body>
+</html>

@@ -1,0 +1,449 @@
+<!doctype html>
+<html lang="en">
+<head>
+  <meta charset="utf-8" />
+  <meta name="viewport" content="width=device-width, initial-scale=1" />
+  <title>AUZA — Tech & Gadgets</title>
+  <link rel="stylesheet" href="test.css">
+</head>
+<body>
+  <!-- TOP BAR -->
+  <div class="topbar">
+    <div class="top-left">
+      <button id="hamburger" aria-label="Open categories" class="hamburger" title="Categories">
+        <span></span><span></span><span></span>
+      </button>
+
+      <!-- AUZA Logo (place auza-logo.png in same folder) -->
+      <div class="brand">
+        <a href="test.html"><img src="images/logo_Auza.jpg" alt="AUZA red and black logo featuring a stylized letter A symbol" class="logo-img"></a>
+        <div class="brand-text">AUZA</div>
+      </div>
+    </div>
+
+    <div class="search-area">
+      <input id="searchInput" type="search" placeholder="Search phones, laptops, accessories...">
+      <button id="searchBtn" class="btn primary">Search</button>
+    </div>
+
+    <div class="top-right">
+      <div class="call">Call to Order: <strong>030 274 0642</strong></div>
+      <div class="top-links">
+        <div class="top-link dropdown" tabindex="0">
+          Account ▾
+          <div class="dropdown-menu" aria-hidden="true">
+            <a href="login.html">Login</a>
+            <a href="register.html">Sign Up</a>
+            <a href="#">Orders</a>
+          </div>
+        </div>
+        <div class="help-menu"></div>
+          <button class="help-button" onclick="toggleDropdown()">Help</button>
+          <div class="dropdown-content" id="helpDropdown">
+    <a href="#">Help Center</a>
+    <a href="#">Place an Order</a>
+    <a href="#">Pay for Your Order</a>
+    <a href="#">Track Your Order</a>
+    <a href="#">Cancel an Order</a>
+    <a href="#">Create a Return</a>
+    <div class="contact-buttons">
+      <button class="chat-button" onclick="startLiveChat()">Live Chat</button>
+      <button class="whatsapp-button" onclick="openWhatsApp()">WhatsApp</button>
+    </div>
+  </div>
+  </div>
+        <div class="top-link cart" id="cartBtn">Cart <span class="cart-count">0</span></div>
+      </div>
+    </div>
+  </div>
+
+  
+
+  <!-- SIDEBAR CATEGORIES -->
+  <aside class="sidebar" id="sidebar" aria-hidden="true" aria-label="Categories">
+    <button class="close-sidebar" id="closeSidebar" aria-label="Close categories">&times;</button>
+    <h4>Categories</h4>
+    <ul class="menu-list">
+        <li><a href="phones.html">Phones</a></li>
+        <li><a href="category.html?cat=Laptops">Laptops</a></li>
+        <li><a href="category.html?cat=Gaming">Gaming</a></li>
+        <li><a href="category.html?cat=Audio">Audio</a></li>
+        <li><a href="category.html?cat=Wearables">Wearables</a></li>
+        <li><a href="category.html?cat=Accessories">Accessories</a></li>
+        <li><a href="category.html?cat=Smart Home">Smart Home</a></li>
+        <li><a href="category.html?cat=Drones">Drones</a></li>
+        <li><a href="category.html?cat=Tablets">Tablets</a></li>
+        <li><a href="category.html?cat=TVs & Monitors">TVs & Monitors</a></li>
+        <li><a href="category.html?cat=Power Devices">Power Devices</a></li>
+    </ul>
+  </aside>
+
+  <!-- MAIN CONTENT -->
+  <main class="container">
+    <!-- HERO / SLIDER -->
+    <section class="hero">
+      <div class="hero-main">
+        <div class="slider" id="slider">
+          <div class="slide active">
+            <img src="sam_img/sam_banner.png" alt="AUZA Promo 1">
+          </div>
+          <div class="slide">
+            <img src="sam_img/GH_WK44_BF_Singlebanner_Oraimo_SIS_m.png" alt="AUZA Promo 2">
+          </div>
+          <div class="slide">
+            <img src="data:image/svg+xml;utf8,<svg xmlns='http://www.w3.org/2000/svg' width='1200' height='360'><rect width='100%' height='100%' fill='%23ffffff'/><text x='50%' y='50%' font-size='28' fill='%230b0b0b' text-anchor='middle'>Smart Home: Save More on Kits & Bundles</text></svg>" alt="AUZA Promo 3">
+          </div>
+        </div>
+
+        <div class="slider-controls">
+          <button id="prevSlide" aria-label="Previous" class="ctrl">&larr;</button>
+          <div id="dots" class="dots" role="tablist" aria-label="Slide dots"></div>
+          <button id="nextSlide" aria-label="Next" class="ctrl">&rarr;</button>
+        </div>
+      </div>
+      
+      <aside class="hero-side">
+        <div class="info-box">
+          <div class="info-item"><strong>AUZA DELIVERY</strong><br/><small>Fast & secure</small></div>
+          <div class="info-item"><strong>SELL ON AUZA</strong><br/><small>Grow your store</small></div>
+          <div class="info-item"><strong>TRACK ORDER</strong><br/><small>Real-time updates</small></div>
+        </div>
+        <div class="treasure">TREASURE HUNT</div>
+      </aside>
+    </section>
+
+    <!-- FLASH SALE BAR -->
+    <section class="flashbar">
+      <div class="flash-left">
+        <div class="flash-title">Flash Sales</div>
+        <div class="flash-timer" id="flashTimer">06h : 24m : 36s</div>
+      </div>
+      <div class="flash-right">
+        <a href="#" class="see-all">See All ▸</a>
+      </div>
+    </section>
+
+    <section class="brand-row">
+  <div class="brand-item">
+    <div class="brand-circle">
+      <img src="sam_img/1 (4).jpg" alt="">
+      <img src="sam_img/1 (7).jpg" alt="">
+      <img src="sam_img/d2816e812eb3fcfb1cad485d43bb5000.jpg" alt="">
+    </div>
+    <span class="brand-name">Oraimo</span>
+  </div>
+
+  <div class="brand-item">
+    <div class="brand-circle">
+      <img src="sam_img/eee65d19c2703aa32adf178d08a55254.jpg" alt="">
+      <img src="sam_img/sam_s24.jpg" alt="">
+    </div>
+    <span class="brand-name">itel</span>
+  </div>
+
+  <div class="brand-item">
+    <div class="brand-circle">
+      <img src="images/42fcd3fe976020bd31c5c368c7cede62.jpg" alt="">
+      <img src="images/3df450ba63d974bd06579d6453cadd8e.jpg" alt="">
+    </div>
+    <span class="brand-name">Xiaomi</span>
+  </div>
+
+  <div class="brand-item">
+    <div class="brand-circle">
+      <img src="img/samsung1.png" alt="">
+      <img src="img/samsung2.png" alt="">
+    </div>
+    <span class="brand-name">Samsung</span>
+  </div>
+  <div class="brand-item">
+    <div class="brand-circle">
+      <img src="img/samsung1.png" alt="">
+      <img src="img/samsung2.png" alt="">
+    </div>
+    <span class="brand-name">Samsung</span>
+  </div>
+
+  <div class="brand-item">
+    <div class="brand-circle">
+      <img src="img/samsung1.png" alt="">
+      <img src="img/samsung2.png" alt="">
+    </div>
+    <span class="brand-name">Samsung</span>
+  </div>
+  <div class="brand-item">
+    <div class="brand-circle">
+      <img src="img/samsung1.png" alt="">
+      <img src="img/samsung2.png" alt="">
+    </div>
+    <span class="brand-name">Samsung</span>
+  </div>
+</section>
+    <!-- Sponsored / Product carousel (horizontal) -->
+<section class="sponsored">
+  <h3 class="section-title">Sponsored products</h3>
+  <div class="sponsored-wrap">
+    <button class="spon-nav left" data-dir="-1" aria-label="Scroll left">&lt;</button>
+    <div class="sponsored-inner" id="sponsoredInner" role="list">
+      
+      <article class="pitem" role="listitem">
+        <div class="pimg"><img src="images/samA57.jpg" alt="Phone X"></div>
+        <div class="pname">Samsung A57</div>
+        <div class="pmeta">
+          <div class="pprice">GH₵ 1,199.00 <span class="old">GH₵ 1,399.00</span></div>
+          <div class="pdisc">-14%</div>
+        </div>
+        <button class="btn add">Add to cart</button>
+      </article>
+
+      <article class="pitem" role="listitem">
+        <div class="pimg"><img src="https://via.placeholder.com/160x120?text=Laptop+Pro" alt="Laptop Pro"></div>
+        <div class="pname">Laptop Pro</div>
+        <div class="pmeta">
+          <div class="pprice">GH₵ 3,499.00 <span class="old">GH₵ 4,199.00</span></div>
+          <div class="pdisc">-16%</div>
+        </div>
+        <button class="btn add">Add to cart</button>
+      </article>
+
+      <article class="pitem" role="listitem">
+        <div class="pimg"><img src="images/headset.jpg" alt="Headphones"></div>
+        <div class="pname">Wireless Headphones</div>
+        <div class="pmeta">
+          <div class="pprice">GH₵ 249.00 <span class="old">GH₵ 349.00</span></div>
+          <div class="pdisc">-29%</div>
+        </div>
+        <button class="btn add">Add to cart</button>
+      </article>
+
+      <article class="pitem" role="listitem">
+        <div class="pimg"><img src="https://via.placeholder.com/160x120?text=Drone" alt="Drone"></div>
+        <div class="pname">Quadcopter Drone</div>
+        <div class="pmeta">
+          <div class="pprice">GH₵ 899.00 <span class="old">GH₵ 1,299.00</span></div>
+          <div class="pdisc">-31%</div>
+        </div>
+        <button class="btn add">Add to cart</button>
+      </article>
+
+      <article class="pitem" role="listitem">
+        <div class="pimg"><img src="images/smartwatch.jpg" alt="Smart Watch"></div>
+        <div class="pname">Smart Watch</div>
+        <div class="pmeta">
+          <div class="pprice">GH₵ 199.00 <span class="old">GH₵ 299.00</span></div>
+          <div class="pdisc">-33%</div>
+        </div>
+        <button class="btn add">Add to cart</button>
+      </article>
+
+    </div>
+    <button class="spon-nav right" data-dir="1" aria-label="Scroll right">&gt;</button>
+  </div>
+
+  <!DOCTYPE html>
+<html lang="en">
+<head>
+  <meta charset="UTF-8">
+  <title>Product Grid Page</title>
+  <link rel="stylesheet" href="styles.css">
+</head>
+<body>
+
+  <!-- Independent Top deals banner -->
+  <div class="top-banner">
+    Top deals
+  </div>
+
+  <!-- Product grid 1 -->
+  <section class="product-grid">
+    <h3 class="section-title">Top picks</h3>
+    <div class="grid">
+      <!-- 5 cards per row -->
+      <div class="card-lg">
+        <div class="badge">-34%</div>
+        <img src="images/nothing.jpg" alt="Phone Z">
+        <div class="card-body">
+          <div class="title">samaung A16</div>
+          <div class="price">GH₵ 2,499.00 <span class="old">GH₵ 3,799.00</span></div>
+          <div class="leftbar"><div class="prog" style="width:55%"></div><small>12 items left</small></div>
+          <button class="btn add">Add to cart</button>
+        </div>
+      </div>
+
+      <div class="card-lg">
+        <div class="badge">-18%</div>
+        <img src="images/lap.jpg" alt="Gaming Laptop">
+        <div class="card-body">
+          <div class="title">GTX Gamer 15"</div>
+          <div class="price">GH₵ 5,999.00 <span class="old">GH₵ 7,399.00</span></div>
+          <div class="leftbar"><div class="prog" style="width:30%"></div><small>5 items left</small></div>
+          <button class="btn add">Add to cart</button>
+        </div>
+      </div>
+
+      <div class="card-lg">
+        <div class="badge">-62%</div>
+        <img src="images/airbud2.jpg" alt="Earbuds">
+        <div class="card-body">
+          <div class="title">AUZA Airbuds</div>
+          <div class="price">GH₵ 199.00 <span class="old">GH₵ 349.00</span></div>
+          <div class="leftbar"><div class="prog" style="width:75%"></div><small>25 items left</small></div>
+          <button class="btn add">Add to cart</button>
+        </div>
+      </div>
+
+      <div class="card-lg">
+        <img src="https://via.placeholder.com/320x220?text=Smart+Home+Kit" alt="Smart Home">
+        <div class="card-body">
+          <div class="title">AUZA Smart Kit</div>
+          <div class="price">GH₵ 449.00 <span class="old">GH₵ 599.00</span></div>
+          <div class="leftbar"><div class="prog" style="width:50%"></div><small>9 items left</small></div>
+          <button class="btn add">Add to cart</button>
+        </div>
+      </div>
+
+      <div class="card-lg">
+        <div class="badge">-20%</div>
+        <img src="images/watch.jpg" alt="Smart Watch">
+        <div class="card-body">
+          <div class="title">Smart Fitness Watch</div>
+          <div class="price">GH₵ 599.00 <span class="old">GH₵ 749.00</span></div>
+          <div class="leftbar"><div class="prog" style="width:40%"></div><small>18 items left</small></div>
+          <button class="btn add">Add to cart</button>
+        </div>
+      </div>
+    </div>
+  </section>
+
+  <!-- Product grid 2 -->
+  <section class="product-grid">
+    <h3 class="section-title">Electronics</h3>
+    <div class="grid">
+      <!-- Add 10 cards (2 rows of 5) -->
+      <div class="card-lg"><img src="images/tv.jpg" alt="Smart TV"><div class="card-body"><div class="title">Ultra HD Smart TV</div><div class="price">GH₵ 3,499.00 <span class="old">GH₵ 4,699.00</span></div><button class="btn add">Add to cart</button></div></div>
+      <div class="card-lg"><img src="images/camera.jpg" alt="Camera"><div class="card-body"><div class="title">Canon DSLR Camera</div><div class="price">GH₵ 2,799.00 <span class="old">GH₵ 3,199.00</span></div><button class="btn add">Add to cart</button></div></div>
+      <div class="card-lg"><img src="images/headphones.jpg" alt="Headphones"><div class="card-body"><div class="title">Noise Cancelling Headphones</div><div class="price">GH₵ 899.00 <span class="old">GH₵ 1,099.00</span></div><button class="btn add">Add to cart</button></div></div>
+      <div class="card-lg"><img src="images/speaker.jpg" alt="Bluetooth Speaker"><div class="card-body"><div class="title">Portable Bluetooth Speaker</div><div class="price">GH₵ 299.00 <span class="old">GH₵ 399.00</span></div><button class="btn add">Add to cart</button></div></div>
+      <div class="card-lg"><img src="images/tablet.jpg" alt="Tablet"><div class="card-body"><div class="title">Android Tablet</div><div class="price">GH₵ 1,499.00 <span class="old">GH₵ 1,799.00</span></div><button class="btn add">Add to cart</button></div></div>
+
+      <div class="card-lg"><img src="images/console.jpg" alt="Game Console"><div class="card-body"><div class="title">NextGen Console</div><div class="price">GH₵ 3,999.00 <span class="old">GH₵ 4,499.00</span></div><button class="btn add">Add to cart</button></div></div>
+      <div class="card-lg"><img src="images/router.jpg" alt="WiFi Router"><div class="card-body"><div class="title">Dual Band Router</div><div class="price">GH₵ 499.00 <span class="old">GH₵ 599.00</span></div><button class="btn add">Add to cart</button></div></div>
+      <div class="card-lg"><img src="images/monitor.jpg" alt="Monitor"><div class="card-body"><div class="title">27" Gaming Monitor</div><div class="price">GH₵ 2,199.00 <span class="old">GH₵ 2,599.00</span></div><button class="btn add">Add to cart</button></div></div>
+      <div class="card-lg"><img src="images/printer.jpg" alt="Printer"><div class="card-body"><div class="title">Wireless Printer</div><div class="price">GH₵ 799.00 <span class="old">GH₵ 999.00</span></div><button class="btn add">Add to cart</button></div></div>
+      <div class="card-lg"><img src="images/drone.jpg" alt="Drone"><div class="card-body"><div class="title">Quadcopter Drone</div><div class="price">GH₵ 1,999.00 <span class="old">GH₵ 2,499.00</span></div><button class="btn add">Add to cart</button></div></div>
+    </div>
+  </section>
+
+  <!-- Product grid 3 -->
+  <section class="product-grid">
+    <h3 class="section-title">Home & Lifestyle</h3>
+    <div class="grid">
+      <!-- Add 10 cards (2 rows of 5) -->
+      <div class="card-lg"><img src="images/blender.jpg" alt="Blender"><div class="card-body"><div class="title">Kitchen Blender</div><div class="price">GH₵ 299.00 <span class="old">GH₵ 429.00</span></div><button class="btn add">Add to cart</button></div></div>
+      <div class="card-lg"><img src="images/chair.jpg" alt="Office Chair"><div class="card-body"><div class="title">Ergonomic Office Chair</div><div class="price">GH₵ 899.00 <span class="old">GH₵ 1,059.00</span></div><
+
+      
+
+  </main>
+
+  <!-- cookie pop -->
+  <div class="cookie" id="cookie" role="dialog" aria-label="Cookie notice">
+    <div class="cookie-text">This site uses cookies to improve experience. Read our Privacy & Cookie notice.</div>
+    <div class="cookie-actions">
+      <button id="acceptCookie" class="btn primary">Accept cookies</button>
+      <button id="closeCookie" class="btn ghost">✕</button>
+    </div>
+  </div>
+
+  <!-- Floating Promo Card -->
+<div class="floating-promo" id="floatingPromo" role="region" aria-label="Promotion">
+  <button id="closePromo" class="close-btn" aria-label="Close promo">✕</button>
+  <div class="fp-title">AUZA BLACK WEEK</div>
+  <div class="fp-sub">Top phones from GH₵ 699</div>
+  <img src="sam_img/d2816e812eb3fcfb1cad485d43bb5000.jpg" alt="promo phone">
+  <a href="blackfriday.html" class="btn primary cta">Shop Now</a>
+</div>
+
+<style>
+.floating-promo {
+  position: fixed;
+  bottom: 20px;
+  left: 20px;
+  width: 220px;
+  background: #fff;
+  border-radius: 10px;
+  box-shadow: 0 4px 12px rgba(0,0,0,0.15);
+  padding: 15px;
+  text-align: center;
+  font-family: Arial, sans-serif;
+  animation: slideIn 0.5s ease-out;
+  z-index: 1000;
+}
+
+.floating-promo .fp-title {
+  font-size: 1.2em;
+  font-weight: bold;
+  color: #111;
+  margin-bottom: 5px;
+}
+
+.floating-promo .fp-sub {
+  font-size: 0.95em;
+  color: #555;
+  margin-bottom: 10px;
+}
+
+.floating-promo img {
+  max-width: 100%;
+  height: auto;
+  margin-bottom: 10px;
+}
+
+.floating-promo .btn.cta {
+  display: inline-block;
+  background: #ff4d4f;
+  color: #fff;
+  padding: 8px 12px;
+  border-radius: 6px;
+  text-decoration: none;
+  font-weight: bold;
+  transition: background 0.3s;
+}
+
+.floating-promo .btn.cta:hover {
+  background: #d9363e;
+}
+
+.close-btn {
+  position: absolute;
+  top: 8px;
+  right: 8px;
+  background: transparent;
+  border: none;
+  font-size: 1.2em;
+  cursor: pointer;
+  color: #888;
+}
+
+.close-btn:hover {
+  color: #333;
+}
+
+@keyframes slideIn {
+  from { transform: translateY(100px); opacity: 0; }
+  to { transform: translateY(0); opacity: 1; }
+}
+</style>
+
+<script>
+document.getElementById("closePromo").addEventListener("click", function() {
+  document.getElementById("floatingPromo").style.display = "none";
+});
+</script>
+  <!-- scroll to top -->
+  <button id="toTop" title="Go to top" aria-label="Scroll to top">▲</button>
+
+  <script src="test.js"></script>
+  <footer></footer>
+</body>
+</html>
